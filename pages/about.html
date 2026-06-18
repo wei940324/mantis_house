@@ -1,0 +1,900 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>關於我們 | 螳螂屋</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style1.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body>
+
+   <header class="navbar">
+    <div class="nav-container">
+  
+      <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="../assets/img/logo.gpu.jpg" alt="Logo" style="width: 45px; height: 45px; object-fit: contain; border-radius: 50%; display: block;">
+        <span style="font-size: 24px; font-weight: bold; color: #ffffff;">螳螂屋</span>
+    </a>
+
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="shop.html">分類導覽</a>
+                        <ul class="dropdown-menu">
+              <li><a href="cpu.html">CPU</a></li>
+              <li><a href="gpu.html">GPU</a></li>
+              <li><a href="motherboard.html">主機板</a></li>
+              <li><a href="memory.html">記憶體</a></li>
+              <li><a href="ssd.html">SSD</a></li>
+              <li><a href="psu.html">電源供應器</a></li>
+              <li><a href="case.html">機殼</a></li>
+              <li><a href="cooler.html">散熱器</a></li>
+              <li><a href="monitor.html">螢幕</a></li>
+              <li><a href="peripherals.html">周邊設備</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="news.html">最新消息</a></li>
+          
+          <li><a href="about.html">關於我們</a></li>
+          
+          <li><a href="shop2.html">周邊設備</a></li>
+          <li><a href="shop.html">零組件總覽</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="nav-actions">
+
+        <form class="search-box" action="search.html" method="get">
+          <input
+            type="search"
+            name="q"
+            placeholder="搜尋 CPU、顯示卡或周邊..."
+            class="search-input"
+          >
+          <button class="search-btn" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+        
+
+
+
+        <div class="member dropdown">
+          <div class="member-icon">
+            <img src="../assets/images/people.jpg" alt="會員" class="nav-icon-img">
+          </div>
+          <ul class="dropdown-menu member-menu">
+            <li><a href="login.html">會員登入</a></li>
+            <li><a href="register.html">會員註冊</a></li>
+            <li><a href="member.html">會員中心</a></li>
+          </ul>
+        </div>
+
+
+        <a href="cart.html" class="cart-link" title="購物車">
+          <div class="cart-icon">
+            <img src="../assets/images/cart.png" alt="購物車" class="nav-icon-img">
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+ 
+  <main class="about-container">
+
+    <section class="about-hero">
+      <div class="hero-content">
+        <h1><i class="fas fa-microchip"></i> 關於 螳螂屋</h1>
+        <p class="hero-subtitle">台灣最專業的電腦零組件購物平台</p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">12</span>
+            <span class="stat-text">年經驗</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">5000+</span>
+            <span class="stat-text">位顧客</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100+</span>
+            <span class="stat-text">種零組件</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">24/7</span>
+            <span class="stat-text">客服支援</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="mission-section">
+      <div class="section-header">
+        <h2><i class="fas fa-flag-checkered"></i> 我們的使命</h2>
+        <p class="section-subtitle">重新定義電腦零組件購物體驗</p>
+      </div>
+      <div class="mission-content">
+        <div class="mission-text">
+          <p>螳螂屋 成立於 2012 年，由一群熱愛電腦零組件的玩家共同創立。我們深刻理解玩家對於電腦的熱情與追求，因此創立了這個專為台灣玩家打造的專業平台。</p>
+          <p>我們的目標是提供最完整、最專業的電腦零組件購物體驗，從 CPU、主機板、顯示卡、記憶體到電競周邊，打造一站式裝機生態系統。</p>
+        </div>
+        <div class="mission-image">
+          <img src="../assets/images/pc-hero-cpu.jpg" alt="螳螂屋裝機服務">
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="values-section">
+      <div class="section-header">
+        <h2><i class="fas fa-star"></i> 核心價值</h2>
+        <p class="section-subtitle">我們堅持的四項原則</p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>專業與安全</h3>
+          <p>所有商品都經過專業技師測試，確保符合最高安全標準，提供完整原廠保固。</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3>誠信服務</h3>
+          <p>透明化的價格政策，誠實的商品描述，絕無隱藏費用，建立長久信任關係。</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>玩家社群</h3>
+          <p>不只是購物，更是玩家交流的平台，定期舉辦玩家聚會、組裝教學等活動。</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h3>永續經營</h3>
+          <p>推廣正確裝機與延長設備壽命的觀念，支持維修再利用，減少不必要的電子浪費。</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="team-section">
+      <div class="section-header" style="text-align: center; margin-bottom: 30px;">
+        <h2><i class="fas fa-user-friends"></i> 報告團隊</h2>
+        <p class="section-subtitle">第十五組學生</p>
+      </div>
+      
+      <div class="team-grid" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 30px;">
+        
+        <div class="team-member" style="flex: 0 1 300px; box-sizing: border-box; text-align: center;">
+          <div class="member-photo">
+            <img src="../assets/img/liwei.jpg" alt="詹力維">
+          </div>
+          <h3>詹力維</h3>
+          <p class="member-role">心得</p>
+          <p class="member-desc" style="text-align: left;">透過本次專案，我將最近想組電腦的慾望轉化為實際的前端成果。從網站架構設計到 CSS 細節整合，每一次問題排除都讓我的前端技術更加成熟。能夠將心裡所想的畫面完整呈現於畫面中，也讓我深刻感受到完成專案所帶來的成就感。</p>
+        </div>
+    
+        <div class="team-member" style="flex: 0 1 300px; box-sizing: border-box; text-align: center;">
+          <div class="member-photo">
+            <img src="../assets/img/chongyi.png" alt="詹崇翊">
+          </div>
+          <h3>詹崇翊</h3>
+          <p class="member-role">心得</p>
+          <p class="member-desc" style="text-align: left;">這次專案我們決定把商品資訊都放在後端，自從用後端整理商品資訊後，發現前端變得很乾淨工作起來很舒服，而且在過程中越做越有成就感，也對自己的成品感到很滿意。</p>
+        </div>
+    
+        <div class="team-member" style="flex: 0 1 300px; box-sizing: border-box; text-align: center;">
+          <div class="member-photo">
+            <img src="../assets/img/long.png" alt="許坤瓏">
+          </div>
+          <h3>許坤瓏</h3>
+          <p class="member-role">心得</p>
+          <p class="member-desc" style="text-align: left;">透過這次專案，我對於如何編寫一個網站有更多的了解，在編排網站的過程中，也讓我的美感有進一步的提升；跟夥伴的合作也讓我受益良多。</p>
+        </div>
+    
+      </div>
+    </section>
+
+    <section class="services-section">
+      <div class="section-header">
+        <h2><i class="fas fa-concierge-bell"></i> 服務項目</h2>
+        <p class="section-subtitle">全方位電腦零組件服務</p>
+      </div>
+      <div class="services-timeline">
+        <div class="service-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>零組件銷售</h3>
+            <p>供應各大品牌 CPU、主機板、顯示卡、記憶體、SSD、電源與機殼，提供清楚的裝機搭配建議。</p>
+          </div>
+        </div>
+        <div class="service-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>組裝升級</h3>
+            <p>依照預算、用途與相容性規劃升級方案，由專業人員協助檢查安裝需求。</p>
+          </div>
+        </div>
+        <div class="service-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>檢測維護</h3>
+            <p>提供電腦清潔、散熱檢查、硬碟健康度檢測、記憶體測試與故障排除服務。</p>
+          </div>
+        </div>
+        <div class="service-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>電競周邊</h3>
+            <p>販售國內外知名鍵盤、滑鼠、耳機、滑鼠墊與直播控制器，提升桌面使用體驗。</p>
+          </div>
+        </div>
+        <div class="service-step">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>組裝教學</h3>
+            <p>提供基礎裝機、零組件相容性、散熱規劃與資料備份教學，提升使用者的維護能力。</p>
+          </div>
+        </div>
+        <div class="service-step">
+          <div class="step-number">06</div>
+          <div class="step-content">
+            <h3>裝機規劃</h3>
+            <p>依照遊戲、剪輯、直播、辦公與 AI 應用需求，規劃完整主機配置與升級路線。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="section-header">
+        <h2><i class="fas fa-map-marker-alt"></i> 聯絡我們</h2>
+        <p class="section-subtitle">我們期待為您服務</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h3>總公司地址</h3>
+              <p>桃園市中壢區中北路200號</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h3>客服專線</h3>
+              <p>(03) 265-9999</p>
+              <p class="contact-note">服務時間：09:00 - 21:00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h3>電子郵件</h3>
+              <p>service@mantishouse.tw</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h3>營業時間</h3>
+              <p>週一至週五：09:00 - 20:00</p>
+              <p>週六、週日：10:00 - 18:00</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3616.532830029102!2d121.240608!3d24.957728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3468215b7c5b9c3f%3A0x5a0c9e5a5f5f5f5f!2z5aSp5rW3!5e0!3m2!1szh-TW!2stw!4v1600000000000!5m2!1szh-TW!2stw" width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="spirit-section">
+      <div class="spirit-content">
+        <div class="spirit-text">
+          <h2><i class="fas fa-microchip"></i> 裝機的精神</h2>
+          <p>對我們來說，電腦零組件不只是商品，更是一種把想像力組成實體工具的方式。每一次升級，都是讓工作、創作與遊戲體驗更順手的一步。</p>
+          <p>我們相信，真正好的電腦不只追求跑分，也重視穩定、散熱、資料安全與後續維護。螳螂屋不只是販售零組件，更是陪使用者完成配置選擇的平台。</p>
+          <p class="spirit-quote">"Build Fast, Build Stable, Build Smart."</p>
+        </div>
+        <div class="spirit-image">
+          <img src="../assets/images/pc-hero-build.jpg" alt="裝機精神">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4><i class="fas fa-microchip"></i> 螳螂屋</h4>
+        <p>台灣專業的電腦零組件與電競周邊購物平台，提供完整裝機解決方案。</p>
+        <div class="social-icons">
+          <a href="about.html"><i class="fab fa-facebook"></i></a>
+          <a href="about.html"><i class="fab fa-instagram"></i></a>
+          <a href="about.html"><i class="fab fa-youtube"></i></a>
+          <a href="about.html"><i class="fab fa-line"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>玩家服務</h4>
+        <ul>
+          <li><a href="about.html"><i class="fas fa-wrench"></i> 電腦零組件維護預約</a></li>
+          <li><a href="about.html"><i class="fas fa-book"></i> 組裝教學報名</a></li>
+          <li><a href="about.html"><i class="fas fa-route"></i> 裝機規劃</a></li>
+          <li><a href="about.html"><i class="fas fa-shield-alt"></i> 保固諮詢</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>購物保障</h4>
+        <ul>
+          <li><a href="about.html"><i class="fas fa-truck"></i> 全台電腦零組件配送</a></li>
+          <li><a href="about.html"><i class="fas fa-undo"></i> 7天鑑賞期</a></li>
+          <li><a href="about.html"><i class="fas fa-headset"></i> 24小時客服</a></li>
+          <li><a href="about.html"><i class="fas fa-certificate"></i> 原廠保固</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>多媒體程式設計 期末專案</h4>
+        <p>組員:朱廷哲,范萬揚,牛致傑,詹力維</p>
+        <p>指導老師: 賴錦慧 老師</p>
+        <p>主題: 電腦電子商務網站</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 螳螂屋 電腦零組件商城 | 多媒體程式設計期末專案 | </p>
+      <div class="payment-methods">
+        <i class="fab fa-cc-visa"></i>
+        <i class="fab fa-cc-mastercard"></i>
+        <i class="fab fa-cc-jcb"></i>
+        <i class="fab fa-cc-amex"></i>
+        <i class="fas fa-credit-card"></i>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+    let lastScrollY = window.scrollY;
+    const navbar = document.querySelector('.navbar');
+
+    window.addEventListener('scroll', () => {
+      const currentScrollY = window.scrollY;
+
+      if (currentScrollY > lastScrollY && currentScrollY > 100) {
+        navbar.classList.add('hide');
+      } else {
+        navbar.classList.remove('hide');
+      }
+
+      lastScrollY = currentScrollY;
+    });
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const statNumbers = document.querySelectorAll('.stat-number');
+      statNumbers.forEach(stat => {
+        const target = parseInt(stat.textContent);
+        let current = 0;
+        const increment = target / 50;
+        
+        const timer = setInterval(() => {
+          current += increment;
+          if (current >= target) {
+            current = target;
+            clearInterval(timer);
+          }
+          stat.textContent = Math.floor(current);
+        }, 30);
+      });
+    });
+  </script>
+
+
+  <style>
+ 
+    .about-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0;
+      overflow: hidden;
+    }
+
+
+    .about-hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), 
+                  url('https://images.unsplash.com/photo-1511994717241-8e4c2e8a2c0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+
+    .hero-content h1 {
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.5rem;
+      color: #1e90ff;
+      margin-bottom: 50px;
+      font-weight: 500;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+      margin-top: 50px;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      display: block;
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 3.5rem;
+      color: #1e90ff;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .stat-text {
+      font-size: 1.1rem;
+      color: #ccc;
+      margin-top: 10px;
+    }
+
+    .mission-section,
+    .values-section,
+    .team-section,
+    .services-section,
+    .contact-section,
+    .spirit-section {
+      padding: 80px 40px;
+    }
+
+    @media (max-width: 768px) {
+      .mission-section,
+      .values-section,
+      .team-section,
+      .services-section,
+      .contact-section,
+      .spirit-section {
+        padding: 60px 20px;
+      }
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-header h2 {
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 2.5rem;
+      color: #1e90ff;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .section-subtitle {
+      font-size: 1.2rem;
+      color: #aaa;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .mission-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 992px) {
+      .mission-content {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .mission-text p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+
+    .mission-image img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 3px solid #1e90ff;
+      box-shadow: 0 10px 30px rgba(30, 144, 255, 0.2);
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 1200px) {
+      .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .value-card {
+      background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+      padding: 35px 25px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid #444;
+      transition: all 0.3s;
+    }
+
+    .value-card:hover {
+      transform: translateY(-10px);
+      border-color: #1e90ff;
+      box-shadow: 0 15px 35px rgba(30, 144, 255, 0.2);
+    }
+
+    .value-icon {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, #1e90ff 0%, #60a5fa 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 25px;
+      font-size: 1.8rem;
+      color: white;
+    }
+
+    .value-card h3 {
+      color: white;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .value-card p {
+      color: #aaa;
+      line-height: 1.7;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 1200px) {
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .team-member {
+      background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid #444;
+      transition: all 0.3s;
+    }
+
+    .team-member:hover {
+      transform: translateY(-5px);
+      border-color: #1e90ff;
+    }
+
+    .member-photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin: 0 auto 20px;
+      border: 3px solid #1e90ff;
+    }
+
+    .member-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .team-member h3 {
+      color: white;
+      margin-bottom: 8px;
+      font-size: 1.3rem;
+    }
+
+    .member-role {
+      color: #1e90ff;
+      font-weight: 600;
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+    }
+
+    .member-desc {
+      color: #aaa;
+      line-height: 1.6;
+      font-size: 0.9rem;
+    }
+
+    .services-timeline {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .services-timeline::before {
+      content: '';
+      position: absolute;
+      left: 30px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, #1e90ff, #60a5fa);
+    }
+
+    @media (max-width: 768px) {
+      .services-timeline::before {
+        left: 20px;
+      }
+    }
+
+    .service-step {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #1e90ff 0%, #60a5fa 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-right: 30px;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      .step-number {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        margin-right: 20px;
+      }
+    }
+
+    .step-content {
+      flex: 1;
+      background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #444;
+    }
+
+    .step-content h3 {
+      color: white;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .step-content p {
+      color: #aaa;
+      line-height: 1.7;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 992px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      margin-bottom: 30px;
+      background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #444;
+    }
+
+    .contact-item i {
+      color: #1e90ff;
+      font-size: 1.5rem;
+      margin-top: 5px;
+    }
+
+    .contact-item h3 {
+      color: white;
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+
+    .contact-item p {
+      color: #ccc;
+      margin-bottom: 5px;
+    }
+
+    .contact-note {
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-top: 5px;
+    }
+
+    .contact-map {
+      height: 400px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 3px solid #1e90ff;
+      box-shadow: 0 10px 30px rgba(30, 144, 255, 0.2);
+    }
+
+    .spirit-section {
+      background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    }
+
+    .spirit-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 992px) {
+      .spirit-content {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .spirit-text h2 {
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 2.5rem;
+      color: #1e90ff;
+      margin-bottom: 25px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .spirit-text p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    .spirit-quote {
+      font-family: 'Noto Sans TC', sans-serif;
+      font-size: 1.8rem;
+      color: #00ff88;
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px;
+      border-left: 4px solid #1e90ff;
+      background: rgba(30, 144, 255, 0.1);
+      border-radius: 8px;
+    }
+
+    .spirit-image img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 3px solid #1e90ff;
+      box-shadow: 0 15px 35px rgba(30, 144, 255, 0.3);
+    }
+
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.2rem;
+      }
+      
+      .stat-number {
+        font-size: 2.5rem;
+      }
+      
+      .section-header h2 {
+        font-size: 2rem;
+      }
+      
+      .spirit-text h2 {
+        font-size: 2rem;
+      }
+      
+      .spirit-quote {
+        font-size: 1.5rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats {
+        gap: 30px;
+      }
+      
+      .stat-item {
+        width: calc(50% - 15px);
+      }
+    }
+  </style>
+</body>
+</html>
+
+
+
+

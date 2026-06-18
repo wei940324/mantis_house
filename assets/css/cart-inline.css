@@ -1,0 +1,174 @@
+﻿.breadcrumb {
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.breadcrumb a {
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.breadcrumb a:hover {
+  color: #1e90ff;
+}
+
+.breadcrumb i {
+  font-size: 0.8rem;
+}
+
+/* 響應式調整 */
+@media (max-width: 992px) {
+  .cart-item {
+    grid-template-columns: 40px 100px 1fr;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .item-image img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .item-details h3 {
+    font-size: 1.1rem;
+  }
+
+  .item-specs {
+    gap: 8px;
+  }
+
+  .spec {
+    padding: 4px 10px;
+    font-size: 0.8rem;
+  }
+
+  .item-actions {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .btn-favorite, .btn-remove {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .cart-container h1 {
+    font-size: 2.2rem;
+  }
+
+  .cart-info {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .cart-summary {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .recommendation-items {
+    grid-template-columns: 1fr;
+  }
+
+  .financing-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .continue-shopping {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .breadcrumb {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .cart-container {
+    padding: 0 15px;
+  }
+
+  .cart-container h1 {
+    font-size: 1.8rem;
+    gap: 10px;
+  }
+
+  .cart-item {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .item-checkbox {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .item-image {
+    grid-column: 1;
+    justify-self: center;
+  }
+
+  .item-details {
+    grid-column: 1;
+  }
+
+  .item-price, .item-quantity, .item-subtotal {
+    grid-column: 1;
+    justify-content: center;
+  }
+
+  .item-features {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .summary-details, .checkout-section {
+    padding: 20px;
+  }
+
+  .finance-plans {
+    flex-direction: column;
+  }
+
+  .promo-code {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #promo-input {
+    width: 100%;
+  }
+
+  .btn-apply {
+    width: 100%;
+  }
+
+  .empty-cart-actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn-browse {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+

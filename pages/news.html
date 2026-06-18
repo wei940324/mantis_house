@@ -1,0 +1,511 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>最新消息</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style2.css">
+  <link rel="stylesheet" href="../assets/css/shop2.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+
+      <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="../assets/img/logo.gpu.jpg" alt="Logo" style="width: 45px; height: 45px; object-fit: contain; border-radius: 50%; display: block;">
+        <span style="font-size: 24px; font-weight: bold; color: #ffffff;">螳螂屋</span>
+    </a>
+
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="shop.html">分類導覽</a>
+                        <ul class="dropdown-menu">
+              <li><a href="cpu.html">CPU</a></li>
+              <li><a href="gpu.html">GPU</a></li>
+              <li><a href="motherboard.html">主機板</a></li>
+              <li><a href="memory.html">記憶體</a></li>
+              <li><a href="ssd.html">SSD</a></li>
+              <li><a href="psu.html">電源供應器</a></li>
+              <li><a href="case.html">機殼</a></li>
+              <li><a href="cooler.html">散熱器</a></li>
+              <li><a href="monitor.html">螢幕</a></li>
+              <li><a href="peripherals.html">周邊設備</a></li>
+            </ul>
+          </li>
+          <li><a href="news.html" class="active">最新消息</a></li>
+          
+          <li><a href="about.html">關於我們</a></li>
+
+          <li><a href="shop2.html" >周邊設備</a></li>
+          <li><a href="shop.html">零組件總覽</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="text" placeholder="搜尋 CPU、顯示卡或周邊..." class="search-input">
+          <button class="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="member dropdown">
+          <div class="member-icon">
+            <img src="../assets/images/people.jpg" alt="會員" class="nav-icon-img">
+          </div>
+          <ul class="dropdown-menu member-menu">
+            <li><a href="login.html">會員登入</a></li>
+            <li><a href="register.html">會員註冊</a></li>
+            <li><a href="member.html">會員中心</a></li>
+          </ul>
+        </div>
+
+        <a href="cart.html" class="cart-link" title="購物車">
+          <div class="cart-icon">
+            <img src="../assets/images/cart.png" alt="購物車" class="nav-icon-img">
+            
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="news-page">
+    <!-- Hero（比照品牌頁：大標、橘色副標、描述、分隔線） -->
+    <section class="news-hero">
+      <h1 class="news-title">最新消息</h1>
+      <p class="news-subtitle">活動公告・到貨資訊・優惠快訊・站內更新</p>
+      <p class="news-desc">
+        這裡整理本站最新動態與重要公告，包含 RTX 顯示卡、DDR5 記憶體、SSD 儲存裝置與組裝服務調整。
+      </p>
+      <div class="news-divider"></div>
+    </section>
+
+    <!-- 篩選列 -->
+    <section class="news-toolbar">
+      <div class="news-chips" id="newsChips">
+        <button class="news-chip active" data-cat="all">全部</button>
+        <button class="news-chip" data-cat="活動">活動</button>
+        <button class="news-chip" data-cat="到貨">到貨</button>
+        <button class="news-chip" data-cat="優惠">優惠</button>
+        <button class="news-chip" data-cat="維護">維護</button>
+        <button class="news-chip" data-cat="公告">公告</button>
+      </div>
+
+      <div class="news-sort">
+        <label for="newsSort">排序</label>
+        <select id="newsSort">
+          <option value="new">最新優先</option>
+          <option value="hot">熱門優先</option>
+          <option value="old">最舊優先</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- 精選公告（長方形深色框＋橘框） -->
+    <section class="news-block">
+      <h2 class="news-block-title"><span class="news-arrow">▶</span> 精選公告</h2>
+      <div class="news-panel" id="newsPinned"></div>
+    </section>
+
+    <!-- 全部消息 -->
+    <section class="news-block">
+      <h2 class="news-block-title"><span class="news-arrow">▶</span> 全部消息</h2>
+
+      <div class="news-panel">
+        <div class="news-cards" id="newsList"></div>
+
+        <div class="news-pager">
+          <button class="news-btn" id="newsPrev" disabled>上一頁</button>
+          <div class="news-pageinfo" id="newsPageInfo">第 1 / 1 頁</div>
+          <button class="news-btn" id="newsNext" disabled>下一頁</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 只加這段 style（不動原本 CSS）-->
+  <style>
+    .news-page{
+      width:min(1100px, 92vw);
+      margin:0 auto;
+      padding:26px 0 46px;
+      color:#f4f4f5;
+    }
+    body{
+      background:
+        radial-gradient(1200px 700px at 50% 0%, rgba(30, 144, 255,.10), transparent 55%),
+        radial-gradient(900px 600px at 0% 35%, rgba(30, 144, 255,.08), transparent 55%),
+        #0b0b0c;
+    }
+
+    .news-hero{ text-align:center; padding:10px 0 8px; }
+    .news-title{
+      margin:0;
+      font-size:62px;
+      letter-spacing:2px;
+      font-weight:900;
+    }
+    .news-subtitle{
+      margin:12px 0 0;
+      color:#ff7a00;
+      font-weight:900;
+      letter-spacing:1px;
+    }
+    .news-desc{
+      margin:14px auto 0;
+      max-width:760px;
+      line-height:1.9;
+      font-size:14px;
+      color:rgba(244,244,245,.70);
+    }
+    .news-divider{
+      margin:20px auto 0;
+      height:1px;
+      width:92%;
+      background:linear-gradient(90deg, transparent, rgba(30, 144, 255,.40), transparent);
+    }
+
+    .news-toolbar{
+      margin:18px 0 14px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .news-chips{ display:flex; gap:10px; flex-wrap:wrap; }
+    .news-chip{
+      cursor:pointer;
+      padding:10px 14px;
+      border-radius:999px;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.10);
+      color:rgba(244,244,245,.85);
+      font-weight:800;
+    }
+    .news-chip:hover{ border-color:rgba(30, 144, 255,.28); }
+    .news-chip.active{
+      background:rgba(30, 144, 255,.10);
+      border-color:rgba(30, 144, 255,.35);
+      color:#fff;
+    }
+
+    .news-sort{ display:flex; align-items:center; gap:10px; color:rgba(244,244,245,.72); font-weight:800; }
+    .news-sort select{
+      background:rgba(255,255,255,.06);
+      color:#f4f4f5;
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:12px;
+      padding:10px 12px;
+      outline:none;
+    }
+
+    .news-block{ margin-top:18px; }
+    .news-block-title{
+      display:flex; align-items:center; gap:10px;
+      color:#ff7a00;
+      font-weight:900;
+      letter-spacing:1px;
+      font-size:20px;
+      margin:12px 0;
+    }
+    .news-arrow{ color:#ff7a00; }
+
+    .news-panel{
+      background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.02));
+      border:1px solid rgba(30, 144, 255,.22);
+      border-radius:18px;
+      padding:16px;
+      box-shadow:0 18px 40px rgba(0,0,0,.55);
+    }
+
+    /* 精選公告 */
+    .news-pin{
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(0,0,0,.18);
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+    }
+    .news-pin + .news-pin{ margin-top:10px; }
+    .news-pin-tag{
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:12px;
+      font-weight:900;
+      background:rgba(30, 144, 255,.12);
+      border:1px solid rgba(30, 144, 255,.28);
+      color:#fff;
+      flex:0 0 auto;
+    }
+    .news-pin-title{ margin:0; font-size:15px; font-weight:900; letter-spacing:.2px; }
+    .news-pin-meta{ margin-top:6px; color:rgba(244,244,245,.66); font-size:12px; line-height:1.7; }
+
+    /* 卡片清單 */
+    .news-cards{
+      display:grid;
+      grid-template-columns:repeat(2, 1fr);
+      gap:12px;
+    }
+    @media (max-width: 760px){ .news-cards{ grid-template-columns:1fr; } }
+
+    .news-card{
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(0,0,0,.18);
+      padding:14px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      min-height:170px;
+    }
+    .news-card-top{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    .news-badge{
+      display:inline-flex; align-items:center;
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:12px;
+      font-weight:900;
+      background:rgba(30, 144, 255,.12);
+      border:1px solid rgba(30, 144, 255,.28);
+      color:#fff;
+    }
+    .news-date{ color:rgba(244,244,245,.62); font-size:12px; font-weight:700; }
+    .news-card h3{
+      margin:0;
+      font-size:16px;
+      font-weight:900;
+      line-height:1.35;
+      letter-spacing:.2px;
+    }
+    .news-card p{
+      margin:0;
+      color:rgba(244,244,245,.70);
+      line-height:1.7;
+      font-size:13px;
+    }
+    .news-tags{ display:flex; gap:8px; flex-wrap:wrap; margin-top:auto; }
+    .news-tag{
+      font-size:12px;
+      padding:5px 9px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.10);
+      color:rgba(244,244,245,.70);
+    }
+
+    .news-pager{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      padding:14px 0 2px;
+      margin-top:12px;
+    }
+    .news-btn{
+      cursor:pointer;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.06);
+      color:#f4f4f5;
+      padding:10px 12px;
+      border-radius:12px;
+      font-weight:900;
+    }
+    .news-btn:hover{ border-color:rgba(30, 144, 255,.35); }
+    .news-btn[disabled]{ opacity:.45; cursor:not-allowed; }
+    .news-pageinfo{ color:rgba(244,244,245,.72); font-weight:800; }
+
+
+.news-page{
+  padding-top: 110px; /*  90~130 微調 */
+}
+
+  </style>
+
+  <!-- 負責：分類/排序/搜尋/分頁/渲染 -->
+  <script>
+    const NEWS_DATA = [
+      { id: 1, cat: "公告", date: "2026-06-01", hot: 99,
+        title: "組裝電腦滿額免運服務上線",
+        desc: "指定零組件與完整主機組裝訂單滿額享免運，出貨前完成基本點亮測試。",
+        tags: ["免運", "組裝"] , pinned: true
+      },
+      { id: 2, cat: "活動", date: "2026-05-28", hot: 88,
+        title: "RTX 顯示卡限時優惠",
+        desc: "RTX 5070 與 RTX 5060 Ti 指定型號限量現貨，搭配電源供應器享組合價。",
+        tags: ["RTX", "顯示卡"], pinned: true
+      },
+      { id: 3, cat: "到貨", date: "2026-05-22", hot: 70,
+        title: "DDR5 32GB / 64GB 記憶體新批次到貨",
+        desc: "Kingston 與 Corsair 熱銷記憶體回補庫存，適合遊戲主機與創作工作站。",
+        tags: ["DDR5", "記憶體", "到貨"]
+      },
+      { id: 4, cat: "維護", date: "2026-05-16", hot: 76,
+        title: "夏季電腦維護提醒：散熱、灰塵、電源穩定",
+        desc: "高溫季節建議清潔濾網、檢查風扇轉速，避免高負載降頻。",
+        tags: ["散熱", "維護"]
+      },
+      { id: 5, cat: "優惠", date: "2026-05-08", hot: 90,
+        title: "SSD 滿額折扣與主機板 CPU 套裝優惠",
+        desc: "Samsung 990 Pro、WD Black SN850X 與指定主機板 CPU 組合享加購優惠。",
+        tags: ["SSD", "套裝"]
+      },
+      { id: 6, cat: "活動", date: "2026-04-26", hot: 55,
+        title: "週末快閃：指定鍵盤滑鼠第二件 7 折",
+        desc: "本週末限定，鍵盤、滑鼠與耳機周邊第二件享 7 折。",
+        tags: ["快閃", "周邊"]
+      }
+    ];
+
+    const state = {
+      cat: "all",
+      q: "",
+      sort: "new",
+      page: 1,
+      pageSize: 6
+    };
+
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+
+    function ymdToTime(ymd){
+      const [y,m,d] = ymd.split("-").map(Number);
+      return new Date(y, m-1, d).getTime();
+    }
+
+    function filtered(){
+      let data = NEWS_DATA.slice();
+
+      if(state.cat !== "all") data = data.filter(x => x.cat === state.cat);
+
+      if(state.q.trim()){
+        const q = state.q.trim().toLowerCase();
+        data = data.filter(x => (x.title + " " + x.desc + " " + (x.tags||[]).join(" ")).toLowerCase().includes(q));
+      }
+
+      if(state.sort === "new") data.sort((a,b)=> ymdToTime(b.date)-ymdToTime(a.date));
+      else if(state.sort === "old") data.sort((a,b)=> ymdToTime(a.date)-ymdToTime(b.date));
+      else data.sort((a,b)=> (b.hot||0)-(a.hot||0));
+
+      return data;
+    }
+
+    function renderPinned(){
+      const pin = $("#newsPinned");
+      const pins = filtered().filter(x => x.pinned);
+
+      if(!pins.length){
+        pin.innerHTML = `<div class="news-pin"><div class="news-pin-tag">提示</div><div><h3 class="news-pin-title">目前沒有符合條件的精選公告</h3><div class="news-pin-meta">請切換分類或清除搜尋條件</div></div></div>`;
+        return;
+      }
+
+      pin.innerHTML = pins.map(x => `
+        <div class="news-pin">
+          <div class="news-pin-tag">${x.cat}</div>
+          <div>
+            <h3 class="news-pin-title">${x.title}</h3>
+            <div class="news-pin-meta">${x.date} ・ ${x.desc}</div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderList(){
+      const data = filtered().filter(x => !x.pinned); 
+
+      const totalPages = Math.max(1, Math.ceil(data.length / state.pageSize));
+      state.page = Math.min(state.page, totalPages);
+
+      const start = (state.page - 1) * state.pageSize;
+      const pageData = data.slice(start, start + state.pageSize);
+
+      $("#newsList").innerHTML = pageData.map(x => `
+        <article class="news-card">
+          <div class="news-card-top">
+            <span class="news-badge">${x.cat}</span>
+            <span class="news-date">${x.date}</span>
+          </div>
+          <h3>${x.title}</h3>
+          <p>${x.desc}</p>
+          <div class="news-tags">
+            ${(x.tags||[]).map(t=>`<span class="news-tag">#${t}</span>`).join("")}
+          </div>
+        </article>
+      `).join("") || `<div style="color:rgba(244,244,245,.7);padding:10px;">找不到符合條件的消息</div>`;
+
+      $("#newsPageInfo").textContent = `第 ${state.page} / ${totalPages} 頁`;
+      $("#newsPrev").disabled = state.page <= 1;
+      $("#newsNext").disabled = state.page >= totalPages;
+    }
+
+    function renderAll(){
+      renderPinned();
+      renderList();
+    }
+
+    // 綁定 navbar 的搜尋框
+    function bindTopSearch(){
+      const input = document.querySelector(".search-input");
+      if(!input) return;
+
+      input.addEventListener("input", (e)=>{
+        state.q = e.target.value;
+        state.page = 1;
+        renderAll();
+      });
+    }
+
+    function bindChips(){
+      $("#newsChips").addEventListener("click", (e)=>{
+        const btn = e.target.closest(".news-chip");
+        if(!btn) return;
+
+        $$(".news-chip").forEach(b=>b.classList.remove("active"));
+        btn.classList.add("active");
+
+        state.cat = btn.dataset.cat;
+        state.page = 1;
+        renderAll();
+      });
+    }
+
+    function bindSort(){
+      $("#newsSort").addEventListener("change", (e)=>{
+        state.sort = e.target.value;
+        state.page = 1;
+        renderAll();
+      });
+    }
+
+    function bindPager(){
+      $("#newsPrev").onclick = ()=>{ state.page--; renderList(); };
+      $("#newsNext").onclick = ()=>{ state.page++; renderList(); };
+    }
+
+    document.addEventListener("DOMContentLoaded", ()=>{
+      bindTopSearch();
+      bindChips();
+      bindSort();
+      bindPager();
+      renderAll();
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+

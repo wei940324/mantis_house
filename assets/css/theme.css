@@ -1,0 +1,425 @@
+﻿:root {
+  --primary: #0b1f3a;
+  --secondary: #050914;
+  --accent: #1e90ff;
+  --text-light: #f5f7fa;
+  --card-bg: #101827;
+  --surface: #0f172a;
+  --surface-2: #162033;
+  --border: rgba(30, 144, 255, 0.32);
+  --border-strong: rgba(30, 144, 255, 0.62);
+  --muted: #a8b3c7;
+  --success: #34d399;
+  --warning: #facc15;
+  --danger: #f87171;
+  --radius: 8px;
+  --shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+html {
+  background: var(--secondary);
+}
+
+body {
+  color: var(--text-light) !important;
+  background:
+    linear-gradient(135deg, rgba(30, 144, 255, 0.08) 0 1px, transparent 1px 28px),
+    linear-gradient(180deg, var(--secondary) 0%, var(--primary) 48%, #07101e 100%) !important;
+}
+
+a {
+  color: inherit;
+}
+
+.navbar {
+  background: rgba(5, 9, 20, 0.96) !important;
+  border-bottom: 1px solid var(--border-strong) !important;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.44), 0 0 22px rgba(30, 144, 255, 0.16) !important;
+  backdrop-filter: blur(14px);
+}
+
+.nav-container {
+  background: transparent !important;
+}
+
+.logo,
+.logo-text,
+.logo span {
+  color: var(--text-light) !important;
+  letter-spacing: 0 !important;
+}
+
+.logo-circle {
+  background: var(--card-bg) !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 0 18px rgba(30, 144, 255, 0.28) !important;
+}
+
+.main-nav .nav-menu a,
+.nav-menu > li > a {
+  color: rgba(245, 247, 250, 0.9) !important;
+  border-radius: var(--radius) !important;
+}
+
+.nav-menu > li > a::after {
+  background: var(--accent) !important;
+}
+
+.main-nav .nav-menu a:hover,
+.main-nav .nav-menu a.active,
+.nav-menu > li > a:hover,
+.nav-menu > li.active > a {
+  color: #ffffff !important;
+  background: rgba(30, 144, 255, 0.18) !important;
+  box-shadow: 0 0 16px rgba(30, 144, 255, 0.22) !important;
+}
+
+.dropdown-menu {
+  background: rgba(8, 14, 27, 0.98) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+.dropdown-menu a,
+.dropdown-menu li a,
+.dropdown-menu .member-greeting,
+.dropdown-menu .member-logout {
+  color: var(--text-light) !important;
+  background: transparent !important;
+  border-color: rgba(30, 144, 255, 0.14) !important;
+  border-radius: 6px !important;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu li a:hover,
+.dropdown-menu .member-logout:hover {
+  color: #ffffff !important;
+  background: rgba(30, 144, 255, 0.22) !important;
+}
+
+.search-box,
+.rg-auth .input,
+.rg-member .field input,
+.form-control,
+input,
+textarea,
+select {
+  color: var(--text-light) !important;
+  background: rgba(16, 24, 39, 0.86) !important;
+  border-color: var(--border) !important;
+}
+
+.search-input,
+.search-input::placeholder,
+input::placeholder,
+textarea::placeholder {
+  color: rgba(245, 247, 250, 0.62) !important;
+}
+
+.search-btn,
+.search-btn:hover,
+.member-icon:hover,
+.cart-icon:hover,
+.favorite-icon:hover {
+  color: var(--accent) !important;
+}
+
+.member-icon,
+.cart-icon,
+.favorite-icon,
+.social-icons a {
+  background: rgba(30, 144, 255, 0.08) !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: none !important;
+}
+
+.member-icon:hover,
+.cart-icon:hover,
+.favorite-icon:hover,
+.social-icons a:hover {
+  background: rgba(30, 144, 255, 0.2) !important;
+  box-shadow: 0 0 18px rgba(30, 144, 255, 0.28) !important;
+}
+
+.badge,
+.rec-badge,
+.discount,
+.item-category {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+}
+
+.btn,
+.button,
+button.btn,
+.btn-primary,
+.btn-register,
+.btn-login,
+.btn-secondary,
+.brand-btn,
+.card-btn,
+.btn-cart,
+.btn-checkout,
+.btn-apply,
+.btn-add-to-cart,
+.qty-btn,
+.small-btn,
+.link-btn,
+.lineup-btn,
+.checkout-actions button {
+  border-radius: var(--radius) !important;
+  border: 1px solid var(--border-strong) !important;
+  background: rgba(30, 144, 255, 0.14) !important;
+  color: var(--text-light) !important;
+  box-shadow: none !important;
+}
+
+.btn:hover,
+.button:hover,
+button.btn:hover,
+.btn-primary:hover,
+.btn-register:hover,
+.btn-login:hover,
+.btn-secondary:hover,
+.brand-btn:hover,
+.brand-btn.active,
+.card-btn:hover,
+.btn-cart:hover,
+.btn-checkout:hover,
+.btn-apply:hover,
+.btn-add-to-cart:hover,
+.qty-btn:hover,
+.small-btn:hover,
+.lineup-btn:hover,
+.checkout-actions button:hover {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 22px rgba(30, 144, 255, 0.34) !important;
+}
+
+.card-btn.primary,
+.btn-primary,
+.btn-checkout,
+.lineup-btn,
+.brand-btn.active {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border-color: var(--accent) !important;
+}
+
+.btn:disabled,
+.card-btn:disabled,
+button:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+}
+
+.card,
+.category-card,
+.cart-items,
+.cart-item,
+.cart-info,
+.summary-details,
+.checkout-section,
+.recommendations,
+.rec-item,
+.financing-info,
+.finance-card,
+.modal,
+.review,
+.empty,
+.brand h2 + ul,
+.brand h2 + p,
+.brand .stat,
+.rg-auth .card,
+.rg-member .card,
+.checkout-dialog-content,
+.checkout-animation,
+.selected-info,
+.finance-plan,
+.checkout-items-list,
+.checkout-details,
+.search-result,
+.news-card,
+.service-card,
+.team-card,
+.value-card,
+.timeline-item {
+  color: var(--text-light) !important;
+  background: linear-gradient(180deg, rgba(16, 24, 39, 0.96), rgba(7, 16, 30, 0.96)) !important;
+  border-color: var(--border) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+.card:hover,
+.category-card:hover,
+.cart-item:hover,
+.rec-item:hover,
+.finance-card:hover,
+.brand .stat:hover,
+.search-result:hover,
+.news-card:hover,
+.service-card:hover,
+.team-card:hover,
+.value-card:hover {
+  border-color: var(--border-strong) !important;
+  box-shadow: var(--shadow), 0 0 24px rgba(30, 144, 255, 0.2) !important;
+}
+
+.thumb,
+.mimg,
+.item-image img,
+.rec-item img,
+.category-card img {
+  background: rgba(5, 9, 20, 0.66) !important;
+  border-color: rgba(30, 144, 255, 0.18) !important;
+}
+
+.thumb img,
+.mimg img,
+.item-image img {
+  object-fit: contain;
+}
+
+.page-title,
+.cart-container h1,
+.lineup-header h2,
+.brand h1,
+.brand h2,
+.section-title,
+.summary-details h3,
+.checkout-section h3,
+.recommendations h3,
+.financing-info h3,
+.checkout-dialog-content h3 {
+  color: var(--text-light) !important;
+  text-shadow: 0 0 18px rgba(30, 144, 255, 0.25) !important;
+  letter-spacing: 0 !important;
+}
+
+.subtitle,
+.lineup-header span,
+.category-chip,
+.price,
+.pprice,
+.item-count,
+.item-subtotal .subtotal,
+.final-total,
+.total-price,
+.rec-price,
+.finance-option h4,
+.review-title,
+.rstars,
+.rating-stars,
+.stars span,
+.footer-section ul li a:hover,
+.payment-methods i:hover,
+.breadcrumb a:hover,
+mark {
+  color: var(--accent) !important;
+}
+
+.total-price,
+.final-total,
+.discount-amount,
+.selected-count,
+.payment-security p,
+.success-icon,
+.success-message-content h3,
+.checkout-icon,
+.checkout-animation h3 {
+  color: var(--success) !important;
+}
+
+.heavy-item-notice,
+.checkout-total,
+.success-message-content strong {
+  color: var(--warning) !important;
+}
+
+.soldout,
+.hint,
+#hint,
+.msg.err,
+.promo-message.error {
+  color: var(--danger) !important;
+}
+
+.category-lineup,
+.brand,
+.search-page,
+.rg-auth,
+.rg-member,
+main,
+.wrap {
+  background:
+    linear-gradient(135deg, rgba(30, 144, 255, 0.07) 0 1px, transparent 1px 28px),
+    linear-gradient(180deg, var(--secondary) 0%, var(--primary) 56%, #07101e 100%) !important;
+}
+
+.promo-marquee,
+.main-footer,
+.footer-bottom {
+  background: rgba(5, 9, 20, 0.96) !important;
+  border-color: var(--border) !important;
+  color: var(--muted) !important;
+}
+
+.promo-track span::before,
+.lineup-btn .line,
+.loading-spinner {
+  background: var(--accent) !important;
+  border-top-color: var(--accent) !important;
+  box-shadow: 0 0 14px rgba(30, 144, 255, 0.72) !important;
+}
+
+.form-label,
+.field label,
+.item-description,
+.spec-summary,
+.stock,
+.pstock,
+.avg,
+.breadcrumb,
+.footer-section p,
+.footer-section a,
+.rec-subtitle,
+.review-meta,
+.empty,
+.muted {
+  color: var(--muted) !important;
+}
+
+.spec,
+.spec td,
+.table,
+.table th,
+.table td,
+.summary-row,
+.finance-plan,
+.review-textarea {
+  border-color: rgba(30, 144, 255, 0.18) !important;
+}
+
+.spec td:first-child,
+.table th {
+  color: var(--accent) !important;
+  background: rgba(30, 144, 255, 0.08) !important;
+}
+
+.overlay,
+.custom-checkout-dialog,
+.checkout-overlay {
+  background: rgba(2, 6, 14, 0.86) !important;
+}
+
+@media (max-width: 768px) {
+  .dropdown-menu {
+    background: rgba(8, 14, 27, 0.95) !important;
+  }
+}
+

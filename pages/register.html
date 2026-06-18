@@ -1,0 +1,172 @@
+﻿<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>會員註冊｜螳螂屋</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style1.css">
+  <link rel="stylesheet" href="../assets/css/site.css" />
+  <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body class="rg-auth">
+
+  <header class="topbar">
+      <header class="navbar">
+    <div class="nav-container">
+  
+      <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="../assets/img/logo.gpu.jpg" alt="Logo" style="width: 45px; height: 45px; object-fit: contain; border-radius: 50%; display: block;">
+        <span style="font-size: 24px; font-weight: bold; color: #ffffff;">螳螂屋</span>
+    </a>
+
+
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="shop.html">分類導覽</a>
+                        <ul class="dropdown-menu">
+              <li><a href="cpu.html">CPU</a></li>
+              <li><a href="gpu.html">GPU</a></li>
+              <li><a href="motherboard.html">主機板</a></li>
+              <li><a href="memory.html">記憶體</a></li>
+              <li><a href="ssd.html">SSD</a></li>
+              <li><a href="psu.html">電源供應器</a></li>
+              <li><a href="case.html">機殼</a></li>
+              <li><a href="cooler.html">散熱器</a></li>
+              <li><a href="monitor.html">螢幕</a></li>
+              <li><a href="peripherals.html">周邊設備</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="news.html">最新消息</a></li>
+          
+          <li><a href="about.html">關於我們</a></li>
+          
+          <li><a href="shop2.html">周邊設備</a></li>
+          <li><a href="shop.html">零組件總覽</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="nav-actions">
+
+        <form class="search-box" action="search.html" method="get">
+          <input
+            type="search"
+            name="q"
+            placeholder="搜尋 CPU、顯示卡或周邊..."
+            class="search-input"
+          >
+          <button class="search-btn" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+        
+
+
+
+        <div class="member dropdown">
+          <div class="member-icon">
+            <img src="../assets/images/people.jpg" alt="會員" class="nav-icon-img">
+          </div>
+          <ul class="dropdown-menu member-menu">
+            <li><a href="login.html">會員登入</a></li>
+            <li><a href="register.html">會員註冊</a></li>
+            <li><a href="member.html">會員中心</a></li>
+          </ul>
+        </div>
+
+
+        <a href="cart.html" class="cart-link" title="購物車">
+          <div class="cart-icon">
+            <img src="../assets/images/cart.png" alt="購物車" class="nav-icon-img">
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card card" aria-label="註冊卡片">
+      <h1 class="title">立即註冊</h1>
+      <p class="subtitle">
+        已有帳號？
+        <a class="a" href="login.html">立即登入</a>
+      </p>
+
+      <form id="registerForm" class="form" novalidate>
+        <label class="sr-only" for="regAccount">手機或Email</label>
+        <input
+          id="regAccount"
+          class="input"
+          type="text"
+          placeholder="請輸入手機號碼 或 Email"
+          autocomplete="username"
+          required
+        />
+
+        <div class="input-with-icon">
+          <label class="sr-only" for="regPassword">密碼</label>
+          <input
+            id="regPassword"
+            class="input"
+            type="password"
+            placeholder="請設定密碼（至少 8 碼）"
+            autocomplete="new-password"
+            minlength="8"
+            required
+          />
+          <button class="icon-btn" type="button" data-toggle="regPassword" aria-label="顯示/隱藏密碼">👁</button>
+        </div>
+
+        <div class="input-with-icon">
+          <label class="sr-only" for="regPassword2">確認密碼</label>
+          <input
+            id="regPassword2"
+            class="input"
+            type="password"
+            placeholder="確認密碼"
+            autocomplete="new-password"
+            minlength="8"
+            required
+          />
+          <button class="icon-btn" type="button" data-toggle="regPassword2" aria-label="顯示/隱藏密碼">👁</button>
+        </div>
+
+        <label class="checkbox">
+          <input id="agree" type="checkbox" />
+          <span>我已閱讀並同意會員條款與隱私權政策（Demo）</span>
+        </label>
+
+        <button id="registerBtn" class="btn btn-disabled" type="submit" disabled>註冊</button>
+
+        <p class="terms">
+          點擊註冊，即表示您已閱讀並同意
+          <a href="about.html" class="a" onclick="return false;">會員條款</a>
+          與
+          <a href="about.html" class="a" onclick="return false;">隱私權條款</a>
+        </p>
+
+        <p id="registerMsg" class="msg" aria-live="polite"></p>
+      </form>
+
+      <div class="hintbox">
+        註冊成功會自動登入並返回上一頁（通常是 index）。
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 螳螂屋 Demo｜LocalStorage 模擬註冊</p>
+  </footer>
+
+<script src="../assets/js/products.js"></script>
+<script src="../assets/js/register.js"></script>
+</body>
+</html>
+
+
+
+
+

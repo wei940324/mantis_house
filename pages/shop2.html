@@ -1,0 +1,178 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>周邊設備 | 螳螂屋</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style2.css">
+  <link rel="stylesheet" href="../assets/css/shop2.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body>
+
+    <header class="navbar">
+    <div class="nav-container">
+  
+      <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="../assets/img/logo.gpu.jpg" alt="Logo" style="width: 45px; height: 45px; object-fit: contain; border-radius: 50%; display: block;">
+        <span style="font-size: 24px; font-weight: bold; color: #ffffff;">螳螂屋</span>
+    </a>
+
+
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="shop.html">分類導覽</a>
+                        <ul class="dropdown-menu">
+              <li><a href="cpu.html">CPU</a></li>
+              <li><a href="gpu.html">GPU</a></li>
+              <li><a href="motherboard.html">主機板</a></li>
+              <li><a href="memory.html">記憶體</a></li>
+              <li><a href="ssd.html">SSD</a></li>
+              <li><a href="psu.html">電源供應器</a></li>
+              <li><a href="case.html">機殼</a></li>
+              <li><a href="cooler.html">散熱器</a></li>
+              <li><a href="monitor.html">螢幕</a></li>
+              <li><a href="peripherals.html">周邊設備</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="news.html">最新消息</a></li>
+          
+          <li><a href="about.html">關於我們</a></li>
+          
+          <li><a href="shop2.html">周邊設備</a></li>
+          <li><a href="shop.html">零組件總覽</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="nav-actions">
+
+        <form class="search-box" action="search.html" method="get">
+          <input
+            type="search"
+            name="q"
+            placeholder="搜尋 CPU、顯示卡或周邊..."
+            class="search-input"
+          >
+          <button class="search-btn" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+        
+
+
+
+
+
+        <div class="member dropdown">
+          <div class="member-icon">
+            <img src="../assets/images/people.jpg" alt="會員" class="nav-icon-img">
+          </div>
+          <ul class="dropdown-menu member-menu">
+            <li><a href="login.html">會員登入</a></li>
+            <li><a href="register.html">會員註冊</a></li>
+            <li><a href="member.html">會員中心</a></li>
+          </ul>
+        </div>
+
+
+        <a href="cart.html" class="cart-link" title="購物車">
+          <div class="cart-icon">
+            <img src="../assets/images/cart.png" alt="購物車" class="nav-icon-img">
+            
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="brand-filter">
+      <h1 class="page-title">周邊設備</h1>
+      <div class="brand-list">
+        <button class="brand-btn active" data-category="all">全部</button>
+        <button class="brand-btn" data-category="keyboard">鍵盤</button>
+        <button class="brand-btn" data-category="mouse">滑鼠</button>
+        <button class="brand-btn" data-category="headset">耳機</button>
+        <button class="brand-btn" data-category="accessory">電競周邊</button>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </main>
+
+<div class="overlay" id="overlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="close" id="closeBtn" aria-label="關閉">✕</button>
+
+    <div class="modal-head">
+      <div class="mimg" id="mImgBox">
+        <img id="pImg" alt="" />
+      </div>
+
+      <div class="minfo">
+        <h2 class="pname" id="pName"></h2>
+
+        <div class="row">
+          <div class="pprice" id="pPrice"></div>
+          <div class="pstock" id="pStock"></div>
+        </div>
+
+        <div class="avg" id="avgRating"></div>
+        <div class="stars" id="stars"></div>
+
+        <div class="review-form">
+          <textarea id="reviewText"></textarea>
+          <div class="btn-row">
+            <button class="btn" id="sendReview">送出評論</button>
+            <button class="btn btn-cart" id="addToCartBtn">加入購物車</button>
+          </div>
+
+          <div id="hint"></div>
+        </div>
+      </div> <!-- ✅ minfo -->
+    </div> <!-- ✅ modal-head -->
+
+    <h3 class="section-title">商品規格</h3>
+    <table class="spec" id="specTable"></table>
+
+    <h3 class="section-title">評論</h3>
+    <div class="reviewList" id="reviewList"></div>
+  </div>
+</div>
+
+
+  <script src="../assets/js/products.js"></script>
+  <script src="../assets/js/cartService.js"></script>
+  <script src="../assets/js/header.js"></script>
+  <script src="../assets/js/catalogPage.js"></script>
+  <script src="../assets/js/shop2.js"></script>
+
+
+
+  <script>
+    let lastScrollY = window.scrollY;
+    const navbar = document.querySelector('.navbar');
+
+    window.addEventListener('scroll', () => {
+      const currentScrollY = window.scrollY;
+
+      if (currentScrollY > lastScrollY && currentScrollY > 100) {
+        navbar.classList.add('hide');
+      } else {
+        navbar.classList.remove('hide');
+      }
+
+      lastScrollY = currentScrollY;
+    });
+  </script>
+</body>
+</html>
+
+
+

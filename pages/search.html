@@ -1,0 +1,163 @@
+﻿<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>站內搜尋 | 螳螂屋</title>
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style1.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    .search-page{ background:#0b0b0b; min-height:100vh; padding:40px 0 80px; color:#fff; }
+    .search-wrap{ width:min(1100px,92vw); margin:0 auto; }
+    .search-title{ font-size:34px; font-weight:900; letter-spacing:1px; margin:0 0 10px; }
+    .search-sub{ color:rgba(255,255,255,.7); margin:0 0 20px; }
+    .search-bar{
+      display:flex; gap:10px; align-items:center;
+      background:#121212; border:1px solid rgba(30, 144, 255,.22);
+      border-radius:14px; padding:10px 12px;
+    }
+    .search-bar input{
+      flex:1; background:transparent; border:0; outline:0;
+      color:#fff; font-size:15px;
+    }
+    .search-bar button{
+      border:0; cursor:pointer; color:#111;
+      background:#1e90ff; padding:10px 14px;
+      border-radius:12px; font-weight:800;
+    }
+    .meta{ margin:16px 0 14px; color:rgba(255,255,255,.65); }
+    .result-list{ display:grid; gap:12px; }
+    .result-card{
+      display:block; text-decoration:none; color:#fff;
+      background:linear-gradient(to bottom, rgba(255,255,255,.04), rgba(255,255,255,.01));
+      border:1px solid rgba(30, 144, 255,.18);
+      border-radius:18px; padding:16px 16px;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .result-card:hover{
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(0,0,0,.25), 0 0 0 2px rgba(30, 144, 255,.35);
+    }
+    .result-top{ display:flex; justify-content:space-between; gap:12px; align-items:center; }
+    .result-title{ font-size:18px; font-weight:900; }
+    .result-tag{
+      font-size:12px; padding:6px 10px;
+      border-radius:999px; background:rgba(30, 144, 255,.14);
+      border:1px solid rgba(30, 144, 255,.22);
+      color:#ffb07a; white-space:nowrap;
+    }
+    .result-excerpt{ margin-top:8px; color:rgba(255,255,255,.75); line-height:1.8; }
+    .result-url{ margin-top:10px; font-size:12px; color:rgba(255,255,255,.45); }
+    mark{ background:rgba(30, 144, 255,.35); color:#fff; padding:0 .2em; border-radius:.3em; }
+    .no-result{ padding:20px; border:1px dashed rgba(30, 144, 255,.35); border-radius:18px; color:rgba(255,255,255,.75); }
+  </style>
+  <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+
+<body>
+
+  
+   <header class="navbar">
+    <div class="nav-container">
+  
+      <a href="index.html" class="logo">
+        <div class="logo-circle">
+          <img src="../assets/img/logo.gpu.jpg" alt="螳螂屋 Logo">
+        </div>
+        <span class="logo-text">螳螂屋</span>
+      </a>
+
+
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="shop.html">分類導覽</a>
+                        <ul class="dropdown-menu">
+              <li><a href="cpu.html">CPU</a></li>
+              <li><a href="gpu.html">GPU</a></li>
+              <li><a href="motherboard.html">主機板</a></li>
+              <li><a href="memory.html">記憶體</a></li>
+              <li><a href="ssd.html">SSD</a></li>
+              <li><a href="psu.html">電源供應器</a></li>
+              <li><a href="case.html">機殼</a></li>
+              <li><a href="cooler.html">散熱器</a></li>
+              <li><a href="monitor.html">螢幕</a></li>
+              <li><a href="peripherals.html">周邊設備</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="news.html">最新消息</a></li>
+          
+          <li><a href="about.html">關於我們</a></li>
+          
+          <li><a href="shop2.html">周邊設備</a></li>
+          <li><a href="shop.html">零組件總覽</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="nav-actions">
+
+        <form class="search-box" action="search.html" method="get">
+          <input
+            type="search"
+            name="q"
+            placeholder="搜尋 CPU、顯示卡或周邊..."
+            class="search-input"
+          >
+          <button class="search-btn" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+        
+
+
+
+        <div class="member dropdown">
+          <div class="member-icon">
+            <img src="../assets/images/people.jpg" alt="會員" class="nav-icon-img">
+          </div>
+          <ul class="dropdown-menu member-menu">
+            <li><a href="login.html">會員登入</a></li>
+            <li><a href="register.html">會員註冊</a></li>
+            <li><a href="member.html">會員中心</a></li>
+          </ul>
+        </div>
+
+
+        <a href="cart.html" class="cart-link" title="購物車">
+          <div class="cart-icon">
+            <img src="../assets/images/cart.png" alt="購物車" class="nav-icon-img">
+            
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="search-page">
+    <div class="search-wrap">
+      <h1 class="search-title">站內搜尋</h1>
+      <p class="search-sub">可搜尋品牌、商品、頁面內容（關於我們、最新消息等）</p>
+
+      <form class="search-bar" action="search.html" method="get">
+        <input id="searchInput" name="q" type="search" placeholder="輸入關鍵字，例如：RTX 5070 / DDR5 / SSD / 客服">
+        <button type="submit"><i class="fas fa-search"></i> 搜尋</button>
+      </form>
+
+      <div id="resultMeta" class="meta"></div>
+      <div id="resultList" class="result-list"></div>
+    </div>
+  </main>
+
+  <script src="../assets/js/products.js"></script>
+  <script src="../assets/js/search.js"></script>
+</body>
+</html>
+
+
+
+

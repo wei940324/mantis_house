@@ -1,0 +1,229 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>螳螂屋｜電腦零組件電商平台</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style1.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body>
+
+
+  <header class="navbar">
+    <div class="nav-container">
+  
+      <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="../assets/img/logo.gpu.jpg" alt="Logo" style="width: 45px; height: 45px; object-fit: contain; border-radius: 50%; display: block;">
+        <span style="font-size: 24px; font-weight: bold; color: #ffffff;">螳螂屋</span>
+    </a>
+
+
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="shop.html">分類導覽</a>
+                        <ul class="dropdown-menu">
+              <li><a href="cpu.html">CPU</a></li>
+              <li><a href="gpu.html">GPU</a></li>
+              <li><a href="motherboard.html">主機板</a></li>
+              <li><a href="memory.html">記憶體</a></li>
+              <li><a href="ssd.html">SSD</a></li>
+              <li><a href="psu.html">電源供應器</a></li>
+              <li><a href="case.html">機殼</a></li>
+              <li><a href="cooler.html">散熱器</a></li>
+              <li><a href="monitor.html">螢幕</a></li>
+              <li><a href="peripherals.html">周邊設備</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="news.html">最新消息</a></li>
+          
+          <li><a href="about.html">關於我們</a></li>
+          
+          <li><a href="shop2.html">周邊設備</a></li>
+          <li><a href="shop.html">零組件總覽</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="nav-actions">
+
+        <form class="search-box" action="search.html" method="get">
+          <input
+            type="search"
+            name="q"
+            placeholder="搜尋 CPU、顯示卡或周邊..."
+            class="search-input"
+          >
+          <button class="search-btn" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+        
+
+
+        <div class="member dropdown">
+          <div class="member-icon">
+            <img src="../assets/images/people.jpg" alt="會員" class="nav-icon-img">
+          </div>
+          <ul class="dropdown-menu member-menu">
+            <li><a href="login.html">會員登入</a></li>
+            <li><a href="register.html">會員註冊</a></li>
+            <li><a href="member.html">會員中心</a></li>
+          </ul>
+        </div>
+
+
+        <a href="cart.html" class="cart-link" title="購物車">
+          <div class="cart-icon">
+            <img src="../assets/images/cart.png" alt="購物車" class="nav-icon-img">
+            
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+<div class="promo-marquee" aria-label="最新優惠">
+  <div class="promo-track">
+    <span>RTX 顯示卡限時優惠</span>
+    <span>DDR5 記憶體組合價</span>
+    <span>SSD 滿額折扣</span>
+    <span>主機板 CPU 套裝優惠</span>
+    <span>全館組裝電腦免運</span>
+    <span>RTX 顯示卡限時優惠</span>
+    <span>DDR5 記憶體組合價</span>
+    <span>SSD 滿額折扣</span>
+    <span>主機板 CPU 套裝優惠</span>
+    <span>全館組裝電腦免運</span>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="slider">
+
+    <div class="slide active"
+         data-id="6"
+         data-link="shop.html?category=gpu&id=6"
+         style="background-image:url('../assets/img/NVIDIA GeForce RTX 5070 12GB.jpg')">
+      <div class="text">
+        <h1>RTX 5070 熱銷中</h1>
+        <p>高效能顯示卡現貨供應，遊戲與創作一次升級</p>
+      </div>
+    </div>
+
+    <div class="slide"
+         data-id="14"
+         data-link="shop.html?category=ram&id=14"
+         style="background-image:url('../assets/img/Corsair Vengeance DDR5 64GB.jpg')">
+      <div class="text">
+        <h1>DDR5 記憶體優惠</h1>
+        <p>32GB / 64GB 套裝組合價，裝機升級更划算</p>
+      </div>
+    </div>
+    <div class="slide"
+         data-id="3"
+         data-link="shop.html?category=cpu&id=3"
+         style="background-image:url('../assets/img/AMD Ryzen 7 9700X.jpg')">
+      <div class="text">
+        <h1>Ryzen 7處理器</h1>
+        <p>熱門 CPU 到貨，搭主機板享套裝優惠</p>
+      </div>
+    </div>
+
+    <div class="slide"
+         data-id="8"
+         data-link="shop.html?category=ssd"
+         style="background-image:url('../assets/images/pc-hero-shipping.jpg')">
+      <div class="text">
+        <h1>組裝電腦滿額免運</h1>
+        <p>螳螂屋精選零組件，從選購到出貨一次到位</p>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="hero-control hero-prev" type="button" aria-label="上一張">
+    <i class="fa-solid fa-chevron-left"></i>
+  </button>
+  <button class="hero-control hero-next" type="button" aria-label="下一張">
+    <i class="fa-solid fa-chevron-right"></i>
+  </button>
+
+  <div class="dots">
+    <button class="dot active" type="button" aria-label="切換到第 1 張"></button>
+    <button class="dot" type="button" aria-label="切換到第 2 張"></button>
+    <button class="dot" type="button" aria-label="切換到第 3 張"></button>
+    <button class="dot" type="button" aria-label="切換到第 4 張"></button>
+  </div>
+</section>
+
+
+
+  <section class="category-lineup">
+    <div class="lineup-header">
+      <h2>分類一覽</h2>
+      <span>PC PARTS LINE UP</span>
+    </div>
+
+    <div class="category-list">
+      <a class="category-card" href="shop.html?category=cpu">
+        <img src="../assets/img/cpu.jpg" alt="CPU">
+        <div class="category-name">CPU 處理器</div>
+      </a>
+
+      <a class="category-card" href="shop.html?category=gpu">
+        <img src="../assets/img/gpu.jpg" alt="顯示卡">
+        <div class="category-name">RTX / RX 顯示卡</div>
+      </a>
+
+      <a class="category-card" href="shop.html?category=ram">
+        <img src="../assets/img/ram.jpg" alt="DDR5 記憶體">
+        <div class="category-name">DDR5 記憶體</div>
+      </a>
+
+      <a class="category-card" href="shop.html?category=ssd">
+        <img src="../assets/img/ssd.jpg" alt="SSD">
+        <div class="category-name">SSD 儲存裝置</div>
+      </a>
+    </div>
+
+    <div class="lineup-btn-wrap">
+      <a href="shop.html" class="lineup-btn">
+        <span class="text">全分類</span>
+        <span class="line"></span>
+      </a>
+    </div>
+  </section>
+  <script>
+    let lastScrollY = window.scrollY;
+    const navbar = document.querySelector('.navbar');
+    window.addEventListener('scroll', () => {
+      const currentScrollY = window.scrollY;
+      if (currentScrollY > lastScrollY && currentScrollY > 100) {
+        navbar.classList.add('hide');
+      } else {
+        navbar.classList.remove('hide');
+      }
+      lastScrollY = currentScrollY;
+    });
+  </script>
+
+
+  <script src="../assets/js/products.js"></script>
+  <script src="../assets/js/cartService.js"></script>
+  <script src="../assets/js/header.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/index.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+

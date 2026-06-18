@@ -1,0 +1,202 @@
+﻿<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>會員中心｜螳螂屋</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style1.css">
+  <link rel="stylesheet" href="../assets/css/site.css" />
+  <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body class="rg-member">
+
+  <header class="topbar">
+   <header class="navbar">
+    <div class="nav-container">
+  
+      <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="../assets/img/logo.gpu.jpg" alt="Logo" style="width: 45px; height: 45px; object-fit: contain; border-radius: 50%; display: block;">
+        <span style="font-size: 24px; font-weight: bold; color: #ffffff;">螳螂屋</span>
+    </a>
+
+      <nav class="main-nav">
+        <ul class="nav-menu">
+          <li class="dropdown">
+            <a href="shop.html">分類導覽</a>
+                        <ul class="dropdown-menu">
+              <li><a href="cpu.html">CPU</a></li>
+              <li><a href="gpu.html">GPU</a></li>
+              <li><a href="motherboard.html">主機板</a></li>
+              <li><a href="memory.html">記憶體</a></li>
+              <li><a href="ssd.html">SSD</a></li>
+              <li><a href="psu.html">電源供應器</a></li>
+              <li><a href="case.html">機殼</a></li>
+              <li><a href="cooler.html">散熱器</a></li>
+              <li><a href="monitor.html">螢幕</a></li>
+              <li><a href="peripherals.html">周邊設備</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="news.html">最新消息</a></li>
+          
+          <li><a href="about.html">關於我們</a></li>
+          
+          <li><a href="shop2.html">周邊設備</a></li>
+          <li><a href="shop.html">零組件總覽</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="nav-actions">
+
+        <form class="search-box" action="search.html" method="get">
+          <input
+            type="search"
+            name="q"
+            placeholder="搜尋 CPU、顯示卡或周邊..."
+            class="search-input"
+          >
+          <button class="search-btn" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+        
+
+
+
+        <div class="member dropdown">
+          <div class="member-icon">
+            <img src="../assets/images/people.jpg" alt="會員" class="nav-icon-img">
+          </div>
+          <ul class="dropdown-menu member-menu">
+            <li><a href="login.html">會員登入</a></li>
+            <li><a href="register.html">會員註冊</a></li>
+            <li><a href="member.html">會員中心</a></li>
+          </ul>
+        </div>
+
+
+        <a href="cart.html" class="cart-link" title="購物車">
+          <div class="cart-icon">
+            <img src="../assets/images/cart.png" alt="購物車" class="nav-icon-img">
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="index.html">首頁</a> <span>／</span> <strong>會員中心</strong>
+    </div>
+
+    <div class="layout">
+      <aside class="card side">
+        <div class="profile-mini">
+          <div class="avatar" aria-hidden="true">PC</div>
+          <div class="mini-text">
+            <div id="miniName" class="mini-name">—</div>
+            <div id="miniAccount" class="mini-account">—</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="會員功能">
+          <button class="nav-btn is-active" type="button" data-panel="profilePanel">基本資料</button>
+          <button class="nav-btn" type="button" data-panel="ordersPanel">歷史消費紀錄</button>
+          <button class="nav-btn" type="button" data-panel="reviewsPanel">評論與評分紀錄</button>
+        </nav>
+      </aside>
+
+      <section class="content">
+        <section id="profilePanel" class="card panel">
+          <div class="card-head">
+            <h1>個人基本資料</h1>
+            <p>可修改後儲存（Demo：LocalStorage）</p>
+          </div>
+
+          <form id="profileForm" class="form" novalidate>
+            <div class="grid">
+              <div class="field">
+                <label for="name">姓名 / 暱稱</label>
+                <input id="name" type="text" required />
+              </div>
+
+              <div class="field">
+                <label for="account">帳號（不可改）</label>
+                <input id="account" type="text" readonly />
+              </div>
+
+              <div class="field">
+                <label for="phone">手機</label>
+                <input id="phone" type="tel" placeholder="09xx-xxx-xxx" />
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="name@example.com" />
+              </div>
+
+              <div class="field span2">
+                <label for="address">收件地址</label>
+                <input id="address" type="text" placeholder="例如：台北市中山區xx路xx號" />
+              </div>
+
+              <div class="field span2">
+                <label for="build">常用主機規格（選填）</label>
+                <input id="build" type="text" placeholder="例如：i7 + RTX 5070 / Ryzen 7 + DDR5" />
+              </div>
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary" type="submit">儲存</button>
+              <button id="resetBtn" class="btn" type="button">還原</button>
+            </div>
+
+            <p id="profileMsg" class="msg" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section id="ordersPanel" class="card panel is-hidden">
+          <div class="card-head">
+            <h1>歷史消費紀錄</h1>
+            <p>顯示訂單編號、日期、狀態、金額</p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="table" aria-label="歷史訂單">
+              <thead>
+                <tr>
+                  <th>訂單編號</th>
+                  <th>日期</th>
+                  <th>狀態</th>
+                  <th class="right">總金額</th>
+                </tr>
+              </thead>
+              <tbody id="ordersBody"></tbody>
+            </table>
+            <div id="ordersEmpty" class="empty is-hidden">目前沒有消費紀錄。</div>
+          </div>
+        </section>
+
+        <section id="reviewsPanel" class="card panel is-hidden">
+          <div class="card-head">
+            <h1>評論與評分紀錄</h1>
+            <p>顯示星等與評論內容，可編輯 / 刪除（Demo）</p>
+          </div>
+
+          <div id="reviewsList" class="reviews"></div>
+          <div id="reviewsEmpty" class="empty is-hidden">目前沒有評論紀錄。</div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <script src="../assets/js/products.js"></script>
+  <script src="../assets/js/member.js"></script>
+</body>
+</html>
+
+
+
+
